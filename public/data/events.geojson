@@ -840,6 +840,27 @@
         "thumbnail": null,
         "category": "Community"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.590082,
+          12.9767936
+        ]
+      },
+      "properties": {
+        "title": "AI for Everyone Bengaluru | Beginner to Expert · AumOS",
+        "date": "",
+        "time": "",
+        "venue": "Bengaluru, IN",
+        "address": "Bengaluru, IN, Bengaluru",
+        "ticket_url": "https://www.meetup.com/aumos-bengaluru-ai-builders-open-source/",
+        "more_info_url": "https://www.meetup.com/aumos-bengaluru-ai-builders-open-source/",
+        "thumbnail": null,
+        "category": "Community"
+      }
     }
   ]
 }
