@@ -861,27 +861,6 @@
         "thumbnail": null,
         "category": "Community"
       }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          77.590082,
-          12.9767936
-        ]
-      },
-      "properties": {
-        "title": "Pranic Healing and Arhatic Yoga Bengaluru, Karnataka",
-        "date": "Dec 24",
-        "time": "6:00 PM IST",
-        "venue": "Bengaluru, IN",
-        "address": "Bengaluru, IN, Bengaluru",
-        "ticket_url": "https://www.meetup.com/pranic-healing-arhatic-yoga-bengaluru-karnataka/",
-        "more_info_url": "https://www.meetup.com/pranic-healing-arhatic-yoga-bengaluru-karnataka/",
-        "thumbnail": null,
-        "category": "Community"
-      }
     }
   ]
 }
