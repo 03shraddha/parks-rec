@@ -1,10 +1,8 @@
+<table align="right"><tr><td><img width="400" src="docs/demo.gif" alt="A Bengaluru map shows tree shade, parks and local events"><br><sub>The map layers: tree shade, parks and events.</sub></td></tr></table>
+
 # Walk the City Without Melting - Bengaluru
 
 Google Maps shows you the fastest route. This shows you the **shadiest** one.
-
-![A Bengaluru map shows tree shade, parks and local events](docs/demo.gif)
-
-*The map layers: tree shade, parks and events.*
 
 Drop two pins, get two routes side by side - one fast, one cool. Every segment is scored against real tree canopy data so you can actually see where you'll be baking vs. walking under leaves. Feels like navigating an anime movie.
 
