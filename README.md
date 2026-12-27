@@ -2,6 +2,10 @@
 
 Google Maps shows you the fastest route. This shows you the **shadiest** one.
 
+![A Bengaluru map shows tree shade, parks and local events](docs/demo.gif)
+
+*The map layers: tree shade, parks and events.*
+
 Drop two pins, get two routes side by side - one fast, one cool. Every segment is scored against real tree canopy data so you can actually see where you'll be baking vs. walking under leaves. Feels like navigating an anime movie.
 
 ---
